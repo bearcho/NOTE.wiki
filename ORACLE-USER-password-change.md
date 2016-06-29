@@ -1,0 +1,1 @@
+alter user "user_id" identified by  "chg_password" replace "bef_password";
